@@ -1,0 +1,1 @@
+[Impressum](https://www.smartestfinance.com/impressum-smartest-finance/)
